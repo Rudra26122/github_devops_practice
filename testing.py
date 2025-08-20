@@ -1,0 +1,1 @@
+print ("hello Dosto,Kya hal chal, kaise he sab log?")
