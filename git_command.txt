@@ -1,0 +1,39 @@
+try { . "c:\Users\Arvind\AppData\Local\Programs\Microsoft VS Code\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" ... 
+   2 ls
+   3 ls -l
+   4 ls -l
+   5 ls
+   6 git init
+   7 ls -a
+   8 dir
+   9 git staus
+  10 git status
+  11 git status
+  12 git add .
+  13 git stauts
+  14 git status
+  15 git add testing.py
+  16 git status
+  17 git rm --cached testing.py
+  18 git status
+  19 git add testing.py
+  20 git status
+  21 git commit -m .
+  22 git commit -m adding "testing.py"
+  23 git config --global arvindwadkar245@gmail.com
+  24 git config --global "arvindwadkar245@gmail.com"
+  25 git config --global user.email "arvindwadkar245@gmail.com"
+  26 git commit -m .
+  27 git status
+  28 ls
+  29 git rm --cached "testing.py"
+  30 ls
+  31 git status
+  32 git add testing.py
+  33 git status
+  34 git commit -m "added testing files"
+  35 rm testing.py
+  36 dir
+  37 git status
+  38 git restore testing.py
+  39 git status
